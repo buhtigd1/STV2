@@ -345,11 +345,3 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 #KODIPROP:inputstream.adaptive.manifest_type=hls
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://nypost.com/wp-content/uploads/sites/2/2025/11/nbc-sports-network-logo-nbc-33770999.jpg?quality=75&strip=all&w=1024" ,NBC Sports
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2351831e4519c8a7204669b56d276258:c01f5966265cfb1fce0ec0ad9a317913
-https://ac-009.live.p7s1video.net/d2e237d7/t_009/cnbc/cenc-default.mpd
-
-
