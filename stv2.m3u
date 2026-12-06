@@ -340,7 +340,7 @@ https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f79bf2acbacc2bb20d3c91bed3c0218a:6d2952994aa33ffa12a7fa4076ec3914
-https://usanetwork.mt.live.viewlift.com/v1/dash/dfe581e0a446a1e548014078b2d81b62b917979d/usanetwork-sle-oneapp-dash-west-v1/Content/LiveEvent/96f8553a-a97b-4f5c-8ffd-fb335ba4d465/DASH/master_1m.mpd?aws.sessionId=5cff5f4b-4476-4ed6-af9b-9509c7da0fec
+https://usanetwork.mt.live.viewlift.com/v1/dash/dfe581e0a446a1e548014078b2d81b62b917979d/usanetwork-sle-oneapp-dash-west-v1/Content/LiveEvent/96f8553a-a97b-4f5c-8ffd-fb335ba4d465/DASH/master_1m.mpd
 
 #EXTINF:-1 tvg-logo="" ,Canal 5
 #KODIPROP:inputstream.adaptive.license_type=clearkey
